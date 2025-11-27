@@ -1,0 +1,21 @@
+.style {
+    background: #88c1d0;
+}
+
+@media only screen and (min-device-width : 1680px) and (max-device-width : 1920px) {
+    .style{
+        background: #ffca4b;
+    }
+}
+
+@media only screen and (min-device-width : 1280px) and (max-device-width : 1680px) {
+    .style{
+        background: #275fa0;
+    }
+}
+
+@media only screen and (max-device-width : 1280px) {
+    .style{
+        background: #ffffff;
+    }
+}

@@ -1,0 +1,56 @@
+.tab1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5vh;
+  background-color: #e5e5e5;
+}
+.tab2 {
+  display: flex;
+  justify-content: center;
+  background-color: #fafafa;
+  padding: 10px 0;
+  gap: 40px;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab2 a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+.tab3{
+  margin:0 0%;
+  background-color: #ffd2b2;
+}
+.tab4{
+  background-color: #ffd2b2;
+}
+.tab4 h3 {
+  text-decoration: underline black;
+  justify-self: center;
+}
+
+.tab4 img {
+  width: 30%;
+  margin: 0 1%;
+  border-radius: 10px;
+  object-fit: cover;
+  height: 50vh;
+}
+
+.title {
+    text-decoration: underline;
+    color: red;
+}
+
+@media only screen and (min-device-width : 10px) and (max-device-width : 1000px) {
+ .tab4 img{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 90%;
+  height: 100%;
+ }
+}

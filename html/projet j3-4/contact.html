@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-widht, initiam-scale=1.0">
+    <title>BloomPetals</title> <!-- titre de la page web -->
+    <link rel="icon" type="image/png" href="./images/logo-bloompetals.png">
+    <link rel="stylesheet" href="./contact_style.css">
+  </head>
+    <body>
+        <div class="tab1">
+            <img src="images/logo-bloompetals.png" alt="logo BloomPetals">
+        </div>
+        <div class="tab2">
+            <a href="index.html">Accueil</a>
+            <a href="entreprise.html">Qui sommes nous</a>
+            <a href="réalisation.html">Nos réalisations</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="tab3">
+          <fieldset>
+              <h4>Formulaire :</h4>
+                <section>
+                  <label>Votre civilité : </label>
+                  <select name="civilité">
+                    <option value="M.">M.</option>
+                    <option value="Mme">Mme</option>
+                  </select><br />
+                </section>
+                <section>
+                  <label>Votre prénom : </label>
+	                <input type="text" name="first_name" size="40" maxlength="25" placeholder="Prénom" required /><br />
+                </section>
+                <section>
+	                <label>Votre nom :</label>
+	                <input type="text" name="last_name" size="40" maxlength="25" placeholder="Nom" required /><br />
+                </section>
+                <section>
+	                <label>Votre adresse postale: </label>
+	                <input type="text" name="address" size="40" maxlength="25" placeholder="adresse postale" required /><br />
+                </section>
+                <section>
+                  <input type="checkbox" required/>En cochant cette case, vous acceptez la politique de confidence<br />
+                </section> 
+                <section>
+	                <input type="submit" value="Envoyer" /><br /><br />
+                </section> 
+          </fieldset>
+         </div> 
+    </body>
+</html>  

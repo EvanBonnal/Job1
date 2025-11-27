@@ -1,0 +1,21 @@
+@media (max-width: 600px)
+{
+    .title  
+    {
+        font-size: 3em;
+        padding: 2vh;
+    }
+    footer{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    footer div ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .members{
+        grid-template-columns: 1fr;
+    }
+}

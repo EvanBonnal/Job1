@@ -1,0 +1,40 @@
+.tab1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5vh;
+  background-color: #e5e5e5;
+}
+.tab2 {
+  display: flex;
+  justify-content: center;
+  background-color: #fafafa;
+  padding: 10px 0;
+  gap: 40px;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab2 a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.tab3 {
+  background-color: #e25f5f;
+}
+
+.tab3 h4{
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.tab3 fieldset {
+  justify-self: center;
+  background-color: #e9a750;
+}
+.tab3 section {
+  margin-top: 5%;
+  margin-bottom: 5%;
+}

@@ -1,0 +1,30 @@
+.bordure {
+    border:2px solid red;
+    align-content: center; 
+    background: beige;
+    padding-left: 10px;
+}
+.center {
+    align-content: center;
+    text-decoration: underline;
+    padding-left: 600px;
+}
+.title{
+    text-decoration: underline;
+}
+.img-py {
+    width: 149px;
+    height: 149px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.img-left{
+    padding-left: 30px;
+}
+.img-center{
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.img-right{
+    padding-right: 30px;
+}

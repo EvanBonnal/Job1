@@ -1,0 +1,88 @@
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+}
+
+/* ---------- BARRE DE NAVIGATION ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #88c1d0;
+  padding: 15px 30px;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: white;
+  font-weight: bold;
+}
+
+/* Liens de navigation */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- HAMBURGER ---------- */
+#menu-toggle {
+  display: none; /* on cache la checkbox */
+}
+
+/* Icône hamburger */
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+}
+
+
+@media screen and (max-width: 767px) {
+  /* Affiche le bouton hamburger */
+  .menu-icon {
+    display: block;
+  }
+
+  /* Cache les liens par défaut */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #88c1d0;
+    text-align: center;
+    gap: 20px;
+    padding: 20px 0;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+  }
+
+  #menu-toggle:checked + .menu-icon + .nav-links {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
